@@ -3,7 +3,7 @@
 ## Overview
 This repository translates privacy theory (**IAPP CIPP/E**, **India DPDP Act 2023**, and **EU AI Act**) and information security frameworks (**ISO/IEC 27001:2022**, **NIST CSF 2.0**, **CompTIA Security+**) into practical, business-ready privacy deliverables.
 
-All artifacts are anchored to one fictional company—**TalentLens AI Pvt. Ltd.**—an India-based B2B HR-Tech SaaS company expanding into the European Union with an AI-driven CV screening product (**SmartScreen AI v1.0**).
+All artifacts are anchored to one fictional company - **TalentLens AI Pvt. Ltd.** - an India-based B2B HR-Tech SaaS company expanding into the European Union with an AI-driven CV screening product (**SmartScreen AI v1.0**).
 
 ## Repository Index
 
